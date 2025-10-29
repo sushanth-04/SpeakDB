@@ -22,7 +22,7 @@ A powerful application that converts natural language queries in multiple langua
 
 ```bash
 # Clone or download the project
-git clone <repository-url>
+git clone https://github.com/sushanth-04/SpeakDB.git
 cd speakdb
 
 # Create virtual environment (recommended)
@@ -47,11 +47,7 @@ pip install -r requirements.txt
 3. Click "Create API Key"
 4. Copy your API key
 
-5. Create a `.env` file in your project root:
-```bash
-# Copy the template
-cp .env.example .env
-```
+5. Create a `.env` file in your project root
 
 6. Open `.env` and add your API key:
 ```bash
@@ -105,15 +101,13 @@ What are the total sales by country?
 ## 🏗️ Project Structure
 
 ```
-multilingual-text-to-sql/
+SpeakDB/
 ├── text_to_sql.py          # Core Text-to-SQL logic
 ├── streamlit_app.py        # Web interface
 ├── requirements.txt        # Python dependencies
 ├── .env                    # API key (create this, NOT in Git)
-├── .env.example           # Template for .env file
 ├── .gitignore             # Git ignore rules
 ├── README.md              # This file
-└── sales_database.db      # Sample database (auto-created)
 ```
 
 ## 🔧 Core Components
